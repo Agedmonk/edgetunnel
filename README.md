@@ -183,6 +183,7 @@
 - [ZMTO(VTEXS)](https://zmto.com/?affid=1532)
 
 ### 🛠 开源代码引用
+- [cmliu/edgetunnel](https://github.com/cmliu/edgetunnel)
 - [zizifn/edgetunnel](https://github.com/zizifn/edgetunnel)
 - [3Kmfi6HP/EDtunnel](https://github.com/6Kmfi6HP/EDtunnel)
 - [SHIJS1999/cloudflare-worker-vless-ip](https://github.com/SHIJS1999/cloudflare-worker-vless-ip)
